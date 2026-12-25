@@ -1,0 +1,38 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      REDIS_URL: redis://redis:6379/0
+      VERIRAG_BUNDLE_PATH: /app/VeriRAG.pkl
+      VERIRAG_ONNX_DIR: /app/data/models/onnx
+    depends_on:
+      redis:
+        condition: service_healthy
+    volumes:
+      - upload_data:/app/data/uploads
+      - onnx_models:/app/data/models/onnx
+      - huggingface_cache:/app/.cache/huggingface
+    restart: unless-stopped
+    init: true
+
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes", "--maxmemory", "256mb", "--maxmemory-policy", "allkeys-lru"]
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    restart: unless-stopped
+
+volumes:
+  upload_data:
+  onnx_models:
+  huggingface_cache:
+  redis_data:

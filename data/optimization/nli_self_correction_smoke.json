@@ -1,0 +1,51 @@
+{
+  "model": "cross-encoder/nli-deberta-v3-small",
+  "generator": "local deterministic test stub (no external request)",
+  "query": "What information is documented about retrieval augmented generation?",
+  "final_reason": "verified",
+  "answer_accepted": true,
+  "attempts": [
+    {
+      "attempt": 0,
+      "reason": "contradicted_claims",
+      "counts": {
+        "Supported": 0,
+        "Contradicted": 1,
+        "Insufficient evidence": 0,
+        "Uncertain": 0
+      }
+    },
+    {
+      "attempt": 1,
+      "reason": "verified",
+      "counts": {
+        "Supported": 1,
+        "Contradicted": 0,
+        "Insufficient evidence": 0,
+        "Uncertain": 0
+      }
+    }
+  ],
+  "states": [
+    "received",
+    "retrieving",
+    "reranked",
+    "generating",
+    "verifying",
+    "retrying",
+    "retrieving",
+    "reranked",
+    "generating",
+    "verifying",
+    "accepted"
+  ],
+  "citations": [
+    "chunk_f83faabe510a661e37dda017"
+  ],
+  "verification_counts": {
+    "Supported": 1,
+    "Contradicted": 0,
+    "Insufficient evidence": 0,
+    "Uncertain": 0
+  }
+}

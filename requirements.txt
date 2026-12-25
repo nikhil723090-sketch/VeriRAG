@@ -1,0 +1,16 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+python-multipart>=0.0.9
+numpy>=1.26
+faiss-cpu>=1.8
+sentence-transformers>=3
+transformers>=4.45
+torch>=2
+pypdf>=4
+beautifulsoup4>=4.12
+openai>=1
+tiktoken>=0.7
+psutil>=5.9
+redis>=5
+onnxruntime>=1.17

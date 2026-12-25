@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+frontend/.env
+frontend/node_modules/
+frontend/dist/
+data/raw/
+data/processed/
+data/chunks/
+data/embeddings/
+data/indexes/
+data/models/
+data/uploads/
+data/evaluation/*.json
+/dshbjhdsb.py

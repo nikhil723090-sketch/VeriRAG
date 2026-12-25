@@ -1,0 +1,46 @@
+{
+  "query": "retrieval augmented generation improves answers with evidence",
+  "model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "device": "cpu",
+  "candidate_count": 5,
+  "model_load_seconds": 24.365244499989785,
+  "rerank_performance": {
+    "elapsed_seconds": 0.5919116000004578,
+    "candidate_count": 5,
+    "batch_size_used": 8
+  },
+  "before_ids": [
+    "chunk_dffec42c0749f350c032973f",
+    "chunk_4b18520f78e73b5a2a7a6345",
+    "chunk_020321034fa4b9b246241329",
+    "chunk_25486fe99cfc07ea5d55e18c",
+    "chunk_e2bb796bd1392f0fe03085bd"
+  ],
+  "after": [
+    {
+      "rank": 1,
+      "chunk_id": "chunk_25486fe99cfc07ea5d55e18c",
+      "reranker_score": 5.974936485290527
+    },
+    {
+      "rank": 2,
+      "chunk_id": "chunk_4b18520f78e73b5a2a7a6345",
+      "reranker_score": 3.2180891036987305
+    },
+    {
+      "rank": 3,
+      "chunk_id": "chunk_dffec42c0749f350c032973f",
+      "reranker_score": 3.014235496520996
+    },
+    {
+      "rank": 4,
+      "chunk_id": "chunk_020321034fa4b9b246241329",
+      "reranker_score": 2.8000824451446533
+    },
+    {
+      "rank": 5,
+      "chunk_id": "chunk_e2bb796bd1392f0fe03085bd",
+      "reranker_score": 2.3329458236694336
+    }
+  ]
+}

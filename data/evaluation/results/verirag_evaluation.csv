@@ -1,0 +1,6 @@
+dataset,records,retrieval_status,generation_status,faithfulness_status,notes
+hotpotqa,1000,NOT EVALUATED,NOT EVALUATED,NOT EVALUATED,No corpus and no query-to-document relevance labels are present in this file
+triviaqa,1000,NOT EVALUATED,NOT EVALUATED,NOT EVALUATED,No corpus and no query-to-document relevance labels are present in this file
+beir,1000,NOT EVALUATED,NOT EVALUATED,NOT EVALUATED,No corpus and no query-to-document relevance labels are present in this file
+scifact,1000,NOT EVALUATED,NOT EVALUATED,NOT EVALUATED,No corpus and no query-to-document relevance labels are present in this file
+rag_faithfulness,1000,NOT EVALUATED,NOT EVALUATED,NOT EVALUATED,No corpus and no query-to-document relevance labels are present in this file

@@ -1,0 +1,132 @@
+{
+  "generated_at": "2026-12-25T20:35:42Z",
+  "dataset_status": {
+    "hotpotqa": {
+      "records": 1000,
+      "retrieval": {
+        "status": "NOT EVALUATED",
+        "reason": "No corpus and no query-to-document relevance labels are present in this file"
+      },
+      "generation": {
+        "status": "NOT EVALUATED",
+        "reason": "No VeriRAG predictions were supplied; source references are available only where listed"
+      },
+      "faithfulness": {
+        "status": "NOT EVALUATED",
+        "reason": "Requires generated predictions paired with claim-level verifier output"
+      }
+    },
+    "triviaqa": {
+      "records": 1000,
+      "retrieval": {
+        "status": "NOT EVALUATED",
+        "reason": "No corpus and no query-to-document relevance labels are present in this file"
+      },
+      "generation": {
+        "status": "NOT EVALUATED",
+        "reason": "No VeriRAG predictions were supplied; source references are available only where listed"
+      },
+      "faithfulness": {
+        "status": "NOT EVALUATED",
+        "reason": "Requires generated predictions paired with claim-level verifier output"
+      }
+    },
+    "beir": {
+      "records": 1000,
+      "retrieval": {
+        "status": "NOT EVALUATED",
+        "reason": "No corpus and no query-to-document relevance labels are present in this file"
+      },
+      "generation": {
+        "status": "NOT EVALUATED",
+        "reason": "No VeriRAG predictions were supplied; source references are available only where listed"
+      },
+      "faithfulness": {
+        "status": "NOT EVALUATED",
+        "reason": "Requires generated predictions paired with claim-level verifier output"
+      }
+    },
+    "scifact": {
+      "records": 1000,
+      "retrieval": {
+        "status": "NOT EVALUATED",
+        "reason": "No corpus and no query-to-document relevance labels are present in this file",
+        "additional_reason": "The file contains claims only; it has no corpus, evidence documents, or labels"
+      },
+      "generation": {
+        "status": "NOT EVALUATED",
+        "reason": "No VeriRAG predictions were supplied; source references are available only where listed"
+      },
+      "faithfulness": {
+        "status": "NOT EVALUATED",
+        "reason": "Requires generated predictions paired with claim-level verifier output"
+      }
+    },
+    "rag_faithfulness": {
+      "records": 1000,
+      "retrieval": {
+        "status": "NOT EVALUATED",
+        "reason": "No corpus and no query-to-document relevance labels are present in this file"
+      },
+      "generation": {
+        "status": "NOT EVALUATED",
+        "reason": "No VeriRAG predictions were supplied; source references are available only where listed"
+      },
+      "faithfulness": {
+        "status": "NOT EVALUATED",
+        "reason": "Requires generated predictions paired with claim-level verifier output",
+        "source_labels_available": true
+      }
+    }
+  },
+  "ablation_status": {
+    "BM25 only": {
+      "status": "NOT EVALUATED",
+      "reason": "No compatible, matched-query result set was supplied for this variant"
+    },
+    "Dense retrieval only": {
+      "status": "NOT EVALUATED",
+      "reason": "No compatible, matched-query result set was supplied for this variant"
+    },
+    "Hybrid retrieval": {
+      "status": "NOT EVALUATED",
+      "reason": "No compatible, matched-query result set was supplied for this variant"
+    },
+    "Hybrid retrieval + reranking": {
+      "status": "NOT EVALUATED",
+      "reason": "No compatible, matched-query result set was supplied for this variant"
+    },
+    "Standard RAG": {
+      "status": "NOT EVALUATED",
+      "reason": "No compatible, matched-query result set was supplied for this variant"
+    },
+    "RAG + hallucination verification": {
+      "status": "NOT EVALUATED",
+      "reason": "No compatible, matched-query result set was supplied for this variant"
+    },
+    "RAG + verification + self-correction": {
+      "status": "NOT EVALUATED",
+      "reason": "No compatible, matched-query result set was supplied for this variant"
+    }
+  },
+  "robustness_status": {
+    "ambiguous": {
+      "status": "NOT EVALUATED",
+      "reason": "No annotated examples and actual system predictions were supplied"
+    },
+    "adversarial": {
+      "status": "NOT EVALUATED",
+      "reason": "No annotated examples and actual system predictions were supplied"
+    },
+    "out_of_domain": {
+      "status": "NOT EVALUATED",
+      "reason": "No annotated examples and actual system predictions were supplied"
+    },
+    "unanswerable": {
+      "status": "NOT EVALUATED",
+      "reason": "No annotated examples and actual system predictions were supplied"
+    }
+  },
+  "experiment_results": [],
+  "measurement_policy": "Only supplied and executed system predictions count as measured; absent predictions and incompatible labels remain NOT EVALUATED."
+}
